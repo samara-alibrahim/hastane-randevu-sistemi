@@ -1,0 +1,14 @@
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\bin\Debug\net8.0-windows\HospitalApp.exe
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\bin\Debug\net8.0-windows\HospitalApp.deps.json
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\bin\Debug\net8.0-windows\HospitalApp.runtimeconfig.json
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\bin\Debug\net8.0-windows\HospitalApp.dll
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\bin\Debug\net8.0-windows\HospitalApp.pdb
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.AssemblyInfoInputs.cache
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.AssemblyInfo.cs
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.csproj.CoreCompileInputs.cache
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.dll
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\refint\HospitalApp.dll
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.pdb
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\HospitalApp.genruntimeconfig.cache
+C:\Users\alieb\OneDrive\Dokumente\HospitalApp\obj\Debug\net8.0-windows\ref\HospitalApp.dll

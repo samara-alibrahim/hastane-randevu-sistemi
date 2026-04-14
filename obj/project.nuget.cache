@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "IKplYvmFbx0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alieb\\OneDrive\\Dokumente\\HospitalApp\\HospitalApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alieb\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\alieb\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\alieb\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\alieb\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
